@@ -1,0 +1,15 @@
+# Install a PyTorch/CUDA build matching your environment first.
+torch
+torchvision
+timm
+numpy
+opencv-python
+Pillow
+jpeg4py
+pandas
+matplotlib
+pycocotools
+lmdb
+PyYAML
+easydict
+tensorboardX

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datasets, pretrained weights, checkpoints, and generated results
+data/
+datasets/
+pretrained/
+pretrained_networks/
+output*/
+tensorboard/
+test_workspace*/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.log
